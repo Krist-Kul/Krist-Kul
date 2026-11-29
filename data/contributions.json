@@ -1,9 +1,9 @@
 {
   "username": "Krist-Kul",
-  "fetched_at": "2026-11-28T15:39:11+00:00",
-  "total": 194,
-  "current_streak": 52,
-  "longest_streak": 52,
+  "fetched_at": "2026-11-29T15:40:14+00:00",
+  "total": 195,
+  "current_streak": 53,
+  "longest_streak": 53,
   "best_day": {
     "date": "2026-04-04",
     "count": 39
@@ -21,44 +21,9 @@
     "2026-08": 9,
     "2026-09": 0,
     "2026-10": 29,
-    "2026-11": 43
+    "2026-11": 44
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1876,6 +1841,11 @@
     },
     {
       "date": "2026-11-28",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "level": 0,
       "count": 0
     }
